@@ -23,7 +23,7 @@ languagetool에서 문법 검사를 하기 전단계의 작업인 품사 태깅�
 
 ## 다른 한국어 품사 태깅
 
-기능과 라이선스를 보면 사용 가능한 한국어 품사 태깅 소프트웨어는 다음으로 압축된다.
+기능과 라이선스를 보면 사용 가능한 오픈소스 한국어 품사 태깅 소프트웨어는 다음으로 압축된다.
 
 - mecab-ko (https://bitbucket.org/eunjeon/mecab-ko), APL
 - 한나눔 (http://semanticweb.kaist.ac.kr/home/index.php/HanNanum), GPLv3
