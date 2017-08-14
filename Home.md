@@ -1,6 +1,6 @@
 한국어 문법 검사
 
-!(demo screenshot in terminal)[images/demo.png]
+![demo screenshot in termina](images/demo.png)
 
 ## 구성 요소
 
