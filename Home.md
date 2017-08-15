@@ -1,6 +1,6 @@
 한국어 문법 검사
 
-![demo screenshot in termina](images/demo.png)
+![브라우저 데모 스크린샷](images/demo.png)
 
 ## 구성 요소
 
