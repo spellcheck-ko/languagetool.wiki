@@ -1,6 +1,6 @@
 한국어 문법 검사
 
-![브라우저 데모 스크린샷](images/demo-firefox.png)
+![브라우저 스크린샷](images/demo-firefox.png)
 
 ## 구성 요소
 
